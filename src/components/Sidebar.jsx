@@ -56,7 +56,7 @@ export default function Sidebar({ active, onNavChange, collapsed, onToggle }) {
             
             {(window.innerWidth < 768 || !collapsed) && (
               <span className="fw-semibold text-white text-nowrap" style={{ fontSize: '14px', letterSpacing: '0.5px' }}>
-                Sales Dashboard
+Dashboard
               </span>
             )}
           </div>
